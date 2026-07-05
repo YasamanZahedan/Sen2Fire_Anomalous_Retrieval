@@ -1,0 +1,21 @@
+# Virtual environment dependencies
+venv/
+ENV/
+env/
+
+# Data directories (Keep local raw data off Git)
+data/
+
+# Python compiled cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE specific settings
+.vscode/
+.idea/
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
